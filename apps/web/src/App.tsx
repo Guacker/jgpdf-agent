@@ -1,10 +1,19 @@
-import React from "react";
+import React from 'react';
+import { Header } from './components/Layout/Header';
+import { Sidebar } from './components/Layout/Sidebar';
+import { Content } from './components/Layout/Content';
+import './styles/global.css';
 
-export default function App() {
+function App() {
   return (
-    <div style={{ padding: 24 }}>
-      <h1>jgpdf-agent</h1>
-      <p>前端就绪</p>
+    <div className="app-container">
+      <Header />
+      <div className="main-container">
+        <Sidebar />
+        <Content />
+      </div>
     </div>
   );
 }
+
+export default App;
