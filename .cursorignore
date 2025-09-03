@@ -1,0 +1,95 @@
+# ===============================
+# 极光Agent（本期无关范围）忽略清单
+# 说明：
+# - 这些路径将被 Cursor 的索引/Agent/Inline Edit/引用大幅“看不到/改不到”
+# - 请结合你的实际仓库结构增删；若未来某任务需要这些目录，再临时移除
+# - 与本期范围相关的目录（server/**, backend/**, api/**, web/**, frontend/**, app/**, db/**, public/**, scripts/**）
+#   已在 .cursor/rules/guardrails.mdc 受控放行，这里不要屏蔽
+# ===============================
+
+# —— 工具产物 / 大文件 / 生成物（无须 AI 读改）——
+# node_modules/
+# pnpm-lock.yaml
+# package-lock.json
+# yarn.lock
+# dist/
+# build/
+# .next/
+# out/
+# coverage/
+# *.log
+# *.tmp
+# .tmp/
+# .temp/
+# .cache/
+# *.map
+
+# # —— 语言与运行时缓存 —— 
+# __pycache__/
+# *.pyc
+# .mypy_cache/
+# .pytest_cache/
+# .tox/
+# .venv/
+# venv/
+# env/
+
+# # —— 仓库与编辑器元数据（避免 AI 误改）——
+# .git/
+# .gitattributes
+# .gitignore
+# .github/**           # 包含 workflows；防止 AI 误改 CI/CD
+# .husky/
+# .vscode/
+# .idea/
+# *.code-workspace
+
+# # —— 与本期无关的应用/模块（按需调整）——
+# apps/admin/**
+# apps/marketing-site/**
+# apps/landing/**
+# apps/desktop/**       # 若有 electron/桌面端
+# apps/mobile/**        # 若有 RN/Flutter 移动端
+# services/legacy/**
+# services/cron/**
+# services/etl/**
+# experiments/**
+# examples/**
+# playground/**
+# demo/**
+# lab/**
+
+# # —— 基础设施/运维（本期不涉及）——
+# infra/**
+# deploy/**
+# charts/**             # Helm
+# k8s/**
+# terraform/**
+# ansible/**
+# docker/**
+# Dockerfile*
+# compose.yaml
+# docker-compose*.yml
+
+# # —— 文档与资产（如需 AI 改文档，再放开具体子目录）——
+# docs/**
+# doc/**
+# design/**
+# figma/**              # 占位，如有导出
+# assets/**
+# static/**
+# public/uploads/**     # 运行期用户上传文件夹（不要读写）
+# *.pdf
+# *.psd
+# *.ai
+# *.sketch
+
+# # —— 安全/敏感（坚决不让 AI 看/动）——
+# .env
+# .env.*
+# *.pem
+# *.key
+# *.cert
+# secrets/**
+# keys/**
+# private/**

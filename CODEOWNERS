@@ -1,0 +1,27 @@
+# ==========================================
+# 极光Agent — CODEOWNERS
+# 说明：
+# - 每个目录必须至少有 1 个 Owner
+# - 与 .cursor/rules/guardrails.mdc 中的 globs 保持一致
+# - 评审人为 GitHub 用户名或团队名（如 @org/team）
+# ==========================================
+
+# 后端相关
+/server/        @Gua
+/backend/       @Gua
+/api/           @Gua
+
+# 前端相关
+/web/           @Gua
+/frontend/      @Gua
+/app/           @Gua
+
+# 数据与脚本
+/db/            @Gua
+/scripts/       @Gua
+
+# 公共资源
+/public/        @Gua
+
+# 默认兜底（所有未单独列出的路径）
+*               @Gua
